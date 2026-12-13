@@ -1,7 +1,6 @@
 ### Hi there! I'm Ryan Niño Dizon also known as "Learn with Jon" 👋 
 [![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ryanninodizon/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ryanninodizon)
-![](https://github.com/ryanninodizon/ryanninodizon/blob/main/mvp-banner-badge.png) 
 [![Learn with Jon](https://img.shields.io/youtube/channel/subscribers/UC5LN8d3ubdOw3YzOF_anAQQ?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@LearnWithJon)
 
 😄 Just a friendly reminder: 
