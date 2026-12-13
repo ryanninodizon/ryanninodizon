@@ -1,9 +1,18 @@
-### Hi there! I'm Ryan Niño Dizon also known as "Learn with Jon" 👋 
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ryanninodizon/)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ryanninodizon)
-[![Learn with Jon](https://img.shields.io/youtube/channel/subscribers/UC5LN8d3ubdOw3YzOF_anAQQ?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@LearnWithJon)
+### Hi there! I'm Ryan Niño Dizon, also known as "Learn with Jon" 👋
 
-😄 Just a friendly reminder: 
+<p>
+  <a href="https://www.linkedin.com/in/ryanninodizon/" target="_blank" rel="noreferrer">
+    <img alt="LinkedIn" src="https://cdn.simpleicons.org/linkedin/0A66C2" width="40" height="40" />
+  </a>&nbsp;&nbsp;
+  <a href="https://x.com/ryanninodizon" target="_blank" rel="noreferrer">
+    <img alt="X" src="https://cdn.simpleicons.org/x/181717" width="40" height="40" />
+  </a>&nbsp;&nbsp;
+  <a href="https://www.youtube.com/@LearnWithJon" target="_blank" rel="noreferrer">
+    <img alt="YouTube" src="https://cdn.simpleicons.org/youtube/FF0000" width="44" height="40" />
+  </a>
+</p>
+
+😄 Just a friendly reminder:
 > Any man who must say, 'I am the king' is no true king. -𝐓𝐲𝐰𝐢𝐧 𝐋𝐚𝐧𝐧𝐢𝐬𝐭𝐞𝐫
 
 <!--
