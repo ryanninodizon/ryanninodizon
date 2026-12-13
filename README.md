@@ -1,14 +1,14 @@
 ### Hi there! I'm Ryan Niño Dizon, also known as "Learn with Jon" 👋
 
-<p>
-  <a href="https://www.linkedin.com/in/ryanninodizon/" target="_blank" rel="noreferrer">
-    <img alt="LinkedIn" src="https://cdn.simpleicons.org/linkedin/0A66C2" width="40" height="40" />
-  </a>&nbsp;&nbsp;
-  <a href="https://x.com/ryanninodizon" target="_blank" rel="noreferrer">
-    <img alt="X" src="https://cdn.simpleicons.org/x/181717" width="40" height="40" />
-  </a>&nbsp;&nbsp;
-  <a href="https://www.youtube.com/@LearnWithJon" target="_blank" rel="noreferrer">
-    <img alt="YouTube" src="https://cdn.simpleicons.org/youtube/FF0000" width="44" height="40" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/ryanninodizon/">
+    <img alt="LinkedIn" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="48" height="48" />
+  </a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/ryanninodizon">
+    <img alt="X" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/x.svg" width="42" height="42" />
+  </a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.youtube.com/@LearnWithJon">
+    <img alt="YouTube" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/youtube/youtube-original.svg" width="54" height="48" />
   </a>
 </p>
 
